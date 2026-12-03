@@ -1,2 +1,1 @@
-# ashish-resume
-Personal software engineer resume website for Ashish Duggal
+Personal portfolio resume website for Ashish Duggal.
